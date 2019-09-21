@@ -1,0 +1,1 @@
+![A sample image of the Cocktail Making webpage](https://drive.google.com/file/d/1CmTrllM7c7uofRRUCfdDS9F_6UhAYzSw/view?usp=sharing)
